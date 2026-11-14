@@ -1,4 +1,12 @@
 <!-- markdownlint-disable first-line-h1 line-length -->
+## v1.3.0
+
+*2026-12-07*
+
+**Added**
+
+- [`mw.date`](https://www.mediawiki.org/wiki/Extension:Scribunto/Lua_reference_manual#mw.date) in a MediaWiki environment
+
 ## v1.2.1
 
 *2026-11-15*

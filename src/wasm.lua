@@ -125,6 +125,12 @@ local scribunto = {
 				dumpObject = empty,
 				log = empty,
 				logObject = empty,
+				date = {
+					fields = {
+						getCurrentDate = empty,
+						new = empty,
+					},
+				},
 				hash = {
 					fields = {
 						hashValue = empty,

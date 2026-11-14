@@ -1,8 +1,9 @@
-import {jsDoc, node, browserES10, extend, getOxlintConfig} from '@bhsd/code-standard';
+import {jsDoc, node, browserES10, reDoS, extend, getOxlintConfig} from '@bhsd/code-standard';
 
 const config = getOxlintConfig(extend(
 	jsDoc,
 	...node,
+	...reDoS,
 	{
 		ignores: [
 			'doc/',

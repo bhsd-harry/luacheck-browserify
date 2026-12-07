@@ -5,7 +5,7 @@
 
 **Added**
 
-- [`mw.date`](https://www.mediawiki.org/wiki/Extension:Scribunto/Lua_reference_manual#mw.date) in a MediaWiki environment
+- [`mw.date`](https://www.mediawiki.org/wiki/Extension:Scribunto/Lua_reference_manual#Date_library) in a MediaWiki environment
 
 ## v1.2.1
 

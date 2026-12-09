@@ -140,7 +140,7 @@ There are a few plugins which allow using Luacheck directly inside an editor,
 showing warnings inline:
 
 - For CodeMirror, [CodeMirror-MediaWiki](https://www.npmjs.com/package/@bhsd/codemirror-mediawiki)
-  contains luacheck checker ([Demo](https://bhsd-harry.github.io/codemirror-mediawiki/#Lua)).
+  contains luacheck checker ([Demo](https://bhsd-harry.github.io/codemirror-mediawiki/?from=luacheck-browserify)).
 - For Monaco editor, [Monaco-Wiki](https://www.npmjs.com/package/monaco-wiki)
   contains luacheck checker ([Demo](https://bhsd-harry.github.io/monaco-wiki/#Lua)).
 

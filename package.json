@@ -26,28 +26,29 @@
 		"url": "git+https://github.com/bhsd-harry/luacheck-browserify.git"
 	},
 	"scripts": {
+		"lint:dist": "tsc -p tsconfig.dist.json && tsc -p tsconfig.dist.json --module nodenext",
 		"lint:ts": "tsc --noEmit && oxlint && eslint --cache .",
 		"lint:md": "myMarkdownlint",
 		"lint:bundle": "eslint --no-config-lookup --no-inline-config --rule 'no-unused-vars: [2, {args: none, caughtErrors: none}]' build/index.js",
-		"lint": "npm run lint:ts && npm run lint:md",
+		"lint": "node --run lint:ts && node --run lint:md",
 		"migrate": "oxlint-migrate eslint.config.mjs",
-		"build": "cd src; node ./bundle.js && npm run size && cd .. && tsc && eslint --no-config-lookup -c eslint.dist.mjs dist/*.min.js",
+		"build": "cd src; node ./bundle.js && node --run size && cd .. && tsc && node --run lint:dist && eslint --no-config-lookup -c eslint.dist.mjs dist/*.min.js",
 		"test:main": "testUtil --require=./dist/index.min.js spec/test.js",
 		"test:es10": "MW=1 testUtil --require=./dist/es.min.js spec/test.js",
 		"test:lua": "cd src; lua test.lua && cd ..",
-		"test": "npm run test:main && npm run test:es10 && npm run test:lua",
+		"test": "node --run test:main && node --run test:es10 && node --run test:lua",
 		"size": "mySize dist/index.min.js"
 	},
 	"devDependencies": {
-		"@bhsd/browser": "^2.4.0",
-		"@bhsd/code-standard": "^5.3.0",
+		"@bhsd/browser": "^2.5.0",
+		"@bhsd/code-standard": "^5.5.0",
 		"@bhsd/nodejs": "^1.5.0",
-		"@bhsd/test-util": "^3.4.1",
+		"@bhsd/test-util": "^3.4.2",
 		"esbuild": "^0.28.2",
 		"eslint": "^10.17.0",
 		"lua-format": "^1.6.1-b",
 		"luabundle": "^1.7.0",
-		"oxlint": "^1.96.0",
+		"oxlint": "^1.99.0",
 		"typescript": "^6.0.3",
 		"wasmoon": "^1.16.0"
 	}

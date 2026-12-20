@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-npm run lint && npm run build && npm test
+node --run lint && node --run build && node --run test
 if [[ $? -eq 0 ]]
 then
 	gsed -i -E "s/\"version\": \".+\"/\"version\": \"$1\"/" package.json
